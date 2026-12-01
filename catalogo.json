@@ -1146,5 +1146,53 @@
             ]
         }
     ]
+},
+    {
+    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha-2026",
+    "tipo": "movie",
+    "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
+    "portada": "https://image.tmdb.org/t/p/w500/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Mk-IAUhX4IQ",
+    "categorias": [
+        "Acción",
+        "Ciencia Ficción"
+    ],
+    "descripcion": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos.",
+    "año": "2026",
+    "calificacion": 7.6,
+    "video": "https://hugh.cdn.rumble.cloud/video/fwe2/f1/s8/2/w/P/2/g/wP2gB.gaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=2411986944-2412078648"
+},
+    {
+    "id": "asistente-virtual-2025",
+    "tipo": "movie",
+    "titulo": "Asistente virtual",
+    "portada": "https://image.tmdb.org/t/p/w500/lniBd0rTtCMi0g4rQL9liHoBGq3.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/1W58j6ZOt1saJU4LsNOqpDdhVBW.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Mk-IAUhX4IQ",
+    "categorias": [
+        "Terror",
+        "Suspenso"
+    ],
+    "descripcion": "Un grupo de antiguos compañeros de clase alquila una casa de campo para relajarse como en los viejos tiempos. El moderno chalet cuenta con todo lo necesario para unas vacaciones cómodas y divertidas, incluido el altavoz inteligente «Alyona». «Alyona» sabe cómo entretener a sus huéspedes y posee numerosas «habilidades»: puede resolver acertijos, gestionar la casa y, además, conoce todos los «trapos sucios» que los amigos ocultan. El dispositivo invita al grupo a jugar a «Encuentra al asesino» y a descubrir las circunstancias de la muerte de su mejor amigo, fallecido hace menos de un año en extrañas circunstancias.",
+    "año": "2025",
+    "calificacion": 7.3,
+    "video": "https://hugh.cdn.rumble.cloud/video/fww1/22/s8/2/4/A/z/h/4AzhB.haa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=3191028736-3191092141"
+},
+    {
+    "id": "vacaciones-de-verano-2023",
+    "tipo": "movie",
+    "titulo": "Vacaciones de verano",
+    "portada": "https://image.tmdb.org/t/p/w500/14SsotUuzTYKmPRxvIoFgHzwegf.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/6n4xts1tPMp9B6jcEuJQmVUsxPH.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Mk-IAUhX4IQ",
+    "categorias": [
+        "Familiares",
+        "Comedia"
+    ],
+    "descripcion": "Al quedar desempleados, dos amigos aceptan trabajar en un hotel de lujo como animadores de niños y llevan a sus hijos a escondidas para que disfruten unas vacaciones diferentes.",
+    "año": "2023",
+    "calificacion": 5.7,
+    "video": "https://hugh.cdn.rumble.cloud/video/s8/2/f/i/t/Y/fitYs.aaa.mp4"
 }
 ]

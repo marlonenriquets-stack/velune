@@ -1209,5 +1209,72 @@
     "año": "2026",
     "calificacion": 8.3,
     "video": "https://usercontent-media-cdn-w6d2uklbktlpw7vvojxk.latencywriter-uplink.com/engine/hls2-c/01/19073/lqzi0tqyrdzy_,n,.urlset/master.m3u8?t=vfiOvQ7yI8ZV9aQMIW5rg3_WckZm-Aw6YY_pVZTExA8&s=1797460277&e=14400&f=95368322&node=nBzawaMffItOYBrmQHL1BUy0P7+6og5wBYO2nknczK0=&i=0.1&sp=2500&asn=13999&q=n&rq=wnKAQsbDelHtk1f6HA71HVh2eeORAPoqJNvP5H9c"
+},
+    {
+    "id": "la-caida-de-la-ballena-2026",
+    "tipo": "movie",
+    "titulo": "La caída de la ballena",
+    "portada": "https://image.tmdb.org/t/p/w500/5d8BZCZQaO3gCdP9JaA5B5qGFsH.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+    "trailer": "https://www.youtube.com/watch?v=pS4qvMZh9fA",
+    "categorias": [
+        "Suspenso"
+    ],
+    "descripcion": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, hasta que es tragado por una enorme ballena.",
+    "año": "2026",
+    "calificacion": 7.2,
+    "video": "https://usercontent-media-cdn-w6d2kuc3ehpz4wnczfyz.latencywriter-uplink.com/engine/hls2-c/01/19151/bqtqymg69q88_,n,.urlset/master.m3u8?t=oA0kyQRVqwP6JgEV7wHQ4_Ro8AZ6xZLLWS7-ByHJmkQ&s=1797460571&e=14400&f=95755380&node=B57W6LSLtKZExvuFyPoq1K3tgSN0lRsrJkZWYY3Gy1U=&i=0.1&sp=2500&asn=13999&q=n&rq=zteJePRSxyKG3dzLS7HELhzlFxQ1qBOAH2NPojDd"
+},
+    {
+    "id": "el-extrano-mundo-de-jack-1993",
+    "tipo": "movie",
+    "titulo": "El extraño mundo de Jack",
+    "portada": "https://image.tmdb.org/t/p/w500/6idNHT0nOD7a1ldv7vhNJFW6jl9.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+    "trailer": "https://www.youtube.com/watch?v=pS4qvMZh9fA",
+    "categorias": [
+        "Familiares",
+        "Animación"
+    ],
+    "descripcion": "Cansado de asustar a los humanos cada 31 de octubre con la misma vieja bolsa de trucos, Jack Skellington, el rey de Halloween Town, secuestra a Santa Claus y planea entregar cabezas encogidas y otros regalos macabros a los niños en la mañana de Navidad. Pero a medida que la Navidad se acerca, la novia de Jack, Sally, intenta frustrar sus planes equivocados.",
+    "año": "1993",
+    "calificacion": 7.9,
+    "video": "https://hugh.cdn.rumble.cloud/video/s8/2/H/E/9/-/HE9-s.caa.mp4"
+},
+    {
+    "id": "kung-fu-panda-2008",
+    "tipo": "movie",
+    "titulo": "Kung Fu Panda",
+    "portada": "https://image.tmdb.org/t/p/w500/zcORJ8s9zsBjvKxP0k4FASQSjpf.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+    "trailer": "https://www.youtube.com/watch?v=pS4qvMZh9fA",
+    "categorias": [
+        "Familiares",
+        "Acción",
+        "Comedia",
+        "Animación"
+    ],
+    "descripcion": "Cuando el Valle de la Paz se ve amenazado, el perezoso Po el panda descubre su destino como el “elegido” y se entrena para convertirse en un héroe de kung fu, pero no será fácil transformar al vago desaliñado en un valiente guerrero. Depende del Maestro Shifu y los Cinco Furiosos: Tigresa, Grulla, Mantis, Víbora y Mono: intentarlo.",
+    "año": "2008",
+    "calificacion": 7.3,
+    "video": "https://1a-1791.com/video/fwe1/d3/s8/2/I/b/R/g/IbRgy.caa.mp4"
+},
+    {
+    "id": "kung-fu-panda-2-2011",
+    "tipo": "movie",
+    "titulo": "Kung Fu Panda 2",
+    "portada": "https://image.tmdb.org/t/p/w500/aNji9U9SPTecmoqGippQUBEyouy.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/iBUIS2duNa9aDfLgRr8thsUPRs0.jpg",
+    "trailer": "https://www.youtube.com/watch?v=pS4qvMZh9fA",
+    "categorias": [
+        "Familiares",
+        "Acción",
+        "Comedia",
+        "Animación"
+    ],
+    "descripcion": "Po está ahora viviendo su sueño como el Guerrero del Dragón, protegiendo el Valle de la Paz junto a sus amigos y sus compañeros maestros del kung fu. Los Cinco Furiosos. Pero su nueva e impresionante vida se encuentra amenazada por la aparición de un villano formidable, que planea usar un arma secreta imparable para conquistar China y destruir el kung fu. Po debe volver la vista a su pasado para descubrir los secretos de su misterioso origen; solo entonces podrá adquirir la fuerza que necesita para vencer.",
+    "año": "2011",
+    "calificacion": 7.1,
+    "video": "https://1a-1791.com/video/fwe1/66/s8/2/L/A/T/g/LATgy.caa.mp4"
 }
 ]

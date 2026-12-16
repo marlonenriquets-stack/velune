@@ -1194,5 +1194,20 @@
     "año": "2023",
     "calificacion": 5.7,
     "video": "https://hugh.cdn.rumble.cloud/video/s8/2/f/i/t/Y/fitYs.aaa.mp4"
+},
+    {
+    "id": "wildwood-el-bosque-salvaje-2026",
+    "tipo": "movie",
+    "titulo": "Wildwood: El bosque salvaje",
+    "portada": "https://image.tmdb.org/t/p/w500/s1LNLz3bdDfdjt67YdXXmTPtcp2.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1KfKStJutDM",
+    "categorias": [
+        "Animación"
+    ],
+    "descripcion": "Después de que su hermano bebé es secuestrado por una parvada de cuervos, la decidida adolescente Prue McKeel y su compañero Curtis Mehlberg inician una desesperada misión de rescate hacia el Bosque Impasable, un bosque encantado oculto justo más allá de Portland, Oregón.",
+    "año": "2026",
+    "calificacion": 8.3,
+    "video": "https://usercontent-media-cdn-w6d2uklbktlpw7vvojxk.latencywriter-uplink.com/engine/hls2-c/01/19073/lqzi0tqyrdzy_,n,.urlset/master.m3u8?t=vfiOvQ7yI8ZV9aQMIW5rg3_WckZm-Aw6YY_pVZTExA8&s=1797460277&e=14400&f=95368322&node=nBzawaMffItOYBrmQHL1BUy0P7+6og5wBYO2nknczK0=&i=0.1&sp=2500&asn=13999&q=n&rq=wnKAQsbDelHtk1f6HA71HVh2eeORAPoqJNvP5H9c"
 }
 ]

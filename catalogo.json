@@ -1276,5 +1276,21 @@
     "año": "2011",
     "calificacion": 7.1,
     "video": "https://1a-1791.com/video/fwe1/66/s8/2/L/A/T/g/LATgy.caa.mp4"
+},
+    {
+    "id": "avengers-doomsday-2026",
+    "tipo": "movie",
+    "titulo": "Avengers: Doomsday",
+    "portada": "https://image.tmdb.org/t/p/w500/7WU8xhLhiCYuRB2VcBnUMvo6kST.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ygcH16d4v2w",
+    "categorias": [
+        "Acción",
+        "Ciencia Ficción"
+    ],
+    "descripcion": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado.",
+    "año": "2026",
+    "calificacion": 6.9,
+    "video": "https://playmogo.com/e/ln0ap4jdvlhg"
 }
 ]

@@ -1307,5 +1307,21 @@
     "año": "2026",
     "calificacion": 7.2,
     "video": "https://usercontent-media-cdn-w6d2kuc3ehpz4wnczfyz.latencywriter-uplink.com/engine/hls2-c/01/19159/zquxs2lpv85a_,n,.urlset/master.m3u8?t=Jjn_Q7fhJ5Mentu5oaePPifLl29AKvqssOVtkilofMk&s=1797619006&e=14400&f=95796033&node=nGv+2JPyfOngXGrGCTxKXAz0XCAB7bSvKrQHnf2dfas=&i=0.1&sp=2500&asn=13999&q=n&rq=UXMDuImqcznSLTobuZCZ3BM2zaz49vdvCtugIccV"
+},
+    {
+    "id": "buddy-2026",
+    "tipo": "movie",
+    "titulo": "Buddy",
+    "portada": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Bv3Odij90K4",
+    "categorias": [
+        "Terror",
+        "Comedia"
+    ],
+    "descripcion": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
+    "año": "2026",
+    "calificacion": 6.7,
+    "video": "https://qcsh3mkrd1sg2.premilkyway.com/hls2/01/14852/u58e81fyo2k4_n/master.m3u8?t=ERp5rD6YP15ump3F_x3UxPxRJtzFmFqaTMfCCMTmYSA&s=1797620770&e=129600&f=74264584&srv=iDBng12Dpb7cLNap&i=0.4&sp=500&p1=iDBng12Dpb7cLNap&p2=iDBng12Dpb7cLNap&asn=13999"
 }
 ]

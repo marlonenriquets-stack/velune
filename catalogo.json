@@ -1292,5 +1292,20 @@
     "año": "2026",
     "calificacion": 6.9,
     "video": "https://playmogo.com/e/ln0ap4jdvlhg"
+},
+    {
+    "id": "duna-parte-tres-2026",
+    "tipo": "movie",
+    "titulo": "Duna: Parte tres",
+    "portada": "https://image.tmdb.org/t/p/w500/qvbjgZjq4DPNHX2LGaXO6wGrchm.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Bv3Odij90K4",
+    "categorias": [
+        "Ciencia Ficción"
+    ],
+    "descripcion": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "año": "2026",
+    "calificacion": 7.2,
+    "video": "https://usercontent-media-cdn-w6d2kuc3ehpz4wnczfyz.latencywriter-uplink.com/engine/hls2-c/01/19159/zquxs2lpv85a_,n,.urlset/master.m3u8?t=Jjn_Q7fhJ5Mentu5oaePPifLl29AKvqssOVtkilofMk&s=1797619006&e=14400&f=95796033&node=nGv+2JPyfOngXGrGCTxKXAz0XCAB7bSvKrQHnf2dfas=&i=0.1&sp=2500&asn=13999&q=n&rq=UXMDuImqcznSLTobuZCZ3BM2zaz49vdvCtugIccV"
 }
 ]

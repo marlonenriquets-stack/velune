@@ -1338,5 +1338,22 @@
     "año": "2026",
     "calificacion": 6.3,
     "video": "https://qcsh3mkrd1sg2.premilkyway.com/hls2/01/14852/u58e81fyo2k4_n/master.m3u8?t=ERp5rD6YP15ump3F_x3UxPxRJtzFmFqaTMfCCMTmYSA&s=1797620770&e=129600&f=74264584&srv=iDBng12Dpb7cLNap&i=0.4&sp=500&p1=iDBng12Dpb7cLNap&p2=iDBng12Dpb7cLNap&asn=13999"
+},
+    {
+    "id": "el-grinch-2018",
+    "tipo": "movie",
+    "titulo": "El Grinch",
+    "portada": "https://image.tmdb.org/t/p/w500/eCHNCoat9L0Q3p4XjBQqV2Zn7Ux.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "trailer": "https://www.youtube.com/watch?v=XkWa4YPXCOs",
+    "categorias": [
+        "Familiares",
+        "Comedia",
+        "Animación"
+    ],
+    "descripcion": "Illumination y Universal Pictures presentan El Grinch, basada en el amado clásico del Dr. Seuss. El Grinch cuenta la historia de un cínico gruñón que va en una misión para robarse la Navidad, sólo para descubrir que su corazón ha cambiado gracias al generoso espíritu de una pequeña niña. Divertida, conmovedora y visualmente impresionante, ¡El Grinch es diversión para toda la familia!",
+    "año": "2018",
+    "calificacion": 6.9,
+    "video": "https://mx2k-limit.peliculaplay.com/502a88e7f25471efbfc736a5e8aa0102/3b2daa8d9e8c4d41a046e7292d489231-e3bebd5aac280445e21779255b40149d-ld.m3u8?auth_key=1797721646-c3e6e92a591b42f6ac1f2aeb7608038d-0-29d5047d1732c106d54b25e9414a99f1&exp=1797808046"
 }
 ]
